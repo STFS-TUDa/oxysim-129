@@ -328,4 +328,4 @@ This work has been funded by the German Research Foundation (DFG) – project nu
 
 ## How to cite
 
-If you use this software, please cite it using the metadata in [`CITATION.cff`](CITATION.cff), or click "Cite this repository" in the GitHub sidebar. A DOI for citing a specific version is also available: [10.5281/zenodo.23240592](https://doi.org/10.5281/zenodo.23240592).
+If you use this software, please cite the accompanying paper published in *SoftwareX*: [10.1016/j.softx.2026.103279](https://doi.org/10.1016/j.softx.2026.103279). The full citation metadata is in `CITATION.cff`. You can also click "Cite this repository" in the GitHub sidebar. A DOI for citing a specific software version is available at [10.5281/zenodo.23240592](https://doi.org/10.5281/zenodo.23240592).
